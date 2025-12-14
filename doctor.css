@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; }
+header { text-align: center; margin-bottom: 30px; }
+h1 { color: #333; }
+main { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.doctor-card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 20px; width: 300px; box-shadow: 2px 2px 5px rgba(0,0,0,0.1); }
+.specialty { color: #007bff; font-weight: bold; }
+.fees ul { list-style-type: none; padding: 0; }
+.fees li { margin-bottom: 5px; }
+footer { text-align: center; margin-top: 40px; color: #777; }
